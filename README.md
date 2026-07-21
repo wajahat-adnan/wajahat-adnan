@@ -22,7 +22,7 @@ Highlights:
 **Status:** Functional application with an active development roadmap.  
 **Source:** Production implementation maintained privately.
 
-### [AI Video Marathon](https://github.com/wajahat-adnan/ai-video-marathon-showcase)
+### [AI Video Editing Tool](https://github.com/wajahat-adnan/ai-video-editing-tool-showcase)
 
 A local-first AI-assisted video-production system for transcript reconstruction, hierarchical visual planning, media routing, and human-reviewed editing workflows.
 
