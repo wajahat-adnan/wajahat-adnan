@@ -4,6 +4,8 @@ Python developer building local-first automation, AI-assisted desktop software, 
 
 I focus on practical tools that combine deterministic logic, structured data, human review, and strong testing. My current projects are designed to run locally or within strict zero-cost constraints.
 
+The featured applications were developed previously in local and private repositories and were migrated here as engineering case studies.
+
 ## Featured Projects
 
 ### [Report Builder](https://github.com/wajahat-adnan/report-builder-showcase)
